@@ -357,7 +357,7 @@ Contributions, issues, and feature requests are welcome!
 **Fakhir Asghar**
 
 - GitHub: [@Fakhir05](https://github.com/Fakhir05)
-- Repository: [Fakhir05/POS-REACT](https://github.com/Fakhir05/JAFFEE-REACT)
+- Repository: [Fakhir05/JAFFEE-REACT](https://github.com/Fakhir05/JAFFEE-REACT)
 
 ---
 
